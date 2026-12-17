@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giới thiệu bản thân - Sinh viên CNTT UTC</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #222;
+      background-color: #f4f6f9;
+      padding: 16px;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+      overflow: hidden;
+    }
+    header {
+      background: #1b4f9c;
+      color: #fff;
+      padding: 24px 20px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    header img {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      border: 3px solid #fff;
+      background: #e9eef7;
+      object-fit: cover;
+    }
+    nav {
+      background: #143b75;
+      padding: 10px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    nav a:hover { text-decoration: underline; }
+    section { padding: 20px; border-bottom: 1px solid #e5e7eb; }
+    h2 { color: #1b4f9c; margin-bottom: 10px; font-size: 20px; }
+    p { margin-bottom: 10px; }
+    ul { margin-left: 22px; }
+    li { margin-bottom: 6px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+    }
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 8px 10px;
+      text-align: left;
+    }
+    th { background: #e8eef8; color: #1b4f9c; }
+    form { display: flex; flex-direction: column; gap: 10px; max-width: 500px; }
+    label { font-weight: bold; font-size: 14px; }
+    input, textarea {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    button {
+      background: #1b4f9c;
+      color: #fff;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover { background: #143b75; }
+    footer {
+      text-align: center;
+      padding: 14px;
+      font-size: 13px;
+      color: #555;
+      background: #f8fafc;
+    }
+    /* Giao diện đáp ứng trên màn hình điện thoại */
+    @media (max-width: 600px) {
+      body { padding: 8px; }
+      header { flex-direction: column; text-align: center; }
+      nav { justify-content: center; }
+      th, td { font-size: 13px; padding: 6px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100'><rect width='100' height='100' fill='%23dbeafe'/><circle cx='50' cy='38' r='18' fill='%231b4f9c'/><path d='M20,90 C20,68 80,68 80,90' fill='%231b4f9c'/></svg>" alt="Ảnh đại diện sinh viên Công nghệ thông tin">
+      <div>
+        <h1>Hoàng Quốc Việt</h1>
+        <p>Sinh viên năm nhất – Ngành Công nghệ thông tin (UTC)</p>
+      </div>
+    </header>
+
+    <nav>
+      <a href="#gioi-thieu">Giới thiệu</a>
+      <a href="#ky-nang">Kỹ năng</a>
+      <a href="#hoc-tap">Kế hoạch học tập</a>
+      <a href="#lien-he">Liên hệ</a>
+      <a href="https://utc.edu.vn" target="_blank">Website UTC</a>
+    </nav>
+
+    <section id="gioi-thieu">
+      <h2>1. Giới thiệu bản thân</h2>
+      <p>Xin chào! Mình là sinh viên khoa Công nghệ thông tin, Trường Đại học Giao thông Vận tải. Mình yêu thích lập trình Web, tìm hiểu về mạng máy tính và xây dựng các sản phẩm phần mềm hữu ích phục vụ học tập.</p>
+    </section>
+
+    <section id="ky-nang">
+      <h2>2. Kỹ năng và Sở thích</h2>
+      <ul>
+        <li>Xây dựng giao diện web cơ bản với HTML5 và CSS3 (Responsive Design).</li>
+        <li>Sử dụng Git và triển khai mã nguồn tĩnh lên GitHub Pages.</li>
+        <li>Kiến thức nền tảng về mạng máy tính, giao thức TCP/IP và HTTP/HTTPS.</li>
+        <li>Sở thích: Đọc tài liệu công nghệ, giải thuật toán và chạy bộ.</li>
+      </ul>
+    </section>
+
+    <section id="hoc-tap">
+      <h2>3. Kế hoạch học tập năm nhất</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Học kỳ</th>
+            <th>Học phần trọng tâm</th>
+            <th>Mục tiêu đạt được</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Học kỳ 1</td>
+            <td>Nhập môn ngành CNTT, Tin học đại cương</td>
+            <td>Nắm vững kiến trúc máy tính, mạng cơ bản và Git/GitHub</td>
+          </tr>
+          <tr>
+            <td>Học kỳ 2</td>
+            <td>Lập trình cơ bản, Thiết kế Web</td>
+            <td>Hoàn thiện dự án web cá nhân hoàn chỉnh và đạt loại Giỏi</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="lien-he">
+      <h2>4. Biểu mẫu liên hệ</h2>
+      <form action="#" method="post">
+        <label for="hoten">Họ và tên:</label>
+        <input type="text" id="hoten" name="hoten" placeholder="Nhập họ và tên của bạn" required>
+
+        <label for="email">Email liên hệ:</label>
+        <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+
+        <label for="noidung">Nội dung lời nhắn:</label>
+        <textarea id="noidung" name="noidung" rows="3" placeholder="Nhập nội dung cần trao đổi..."></textarea>
+
+        <button type="submit">Gửi liên hệ</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 - Trang web thực hành Nhập môn ngành Công nghệ thông tin</p>
+    </footer>
+  </div>
+</body>
+</html>
